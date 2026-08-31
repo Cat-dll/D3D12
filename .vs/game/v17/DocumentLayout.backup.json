@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\antoi\\source\\repos\\D3D12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Users\\antoi\\source\\repos\\D3D12\\src\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|game||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Users\\antoi\\source\\repos\\D3D12\\src\\third_party\\ts_stb_sprintf.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\third_party\\ts_stb_sprintf.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F01F06CF-C029-4992-B936-EB799F20D0EE}|bin\\debug\\game.exe|D:\\Users\\antoi\\source\\repos\\D3D12\\bin\\debug\\game.exe||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|919d7fa1-9ce2-4d9f-896d-e7b38d47e562",
+      "RelativeMoniker": "D:0:0:{F01F06CF-C029-4992-B936-EB799F20D0EE}|bin\\debug\\game.exe|solutionrelative:bin\\debug\\game.exe||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|919d7fa1-9ce2-4d9f-896d-e7b38d47e562"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ts_stb_sprintf.h",
+              "DocumentMoniker": "D:\\Users\\antoi\\source\\repos\\D3D12\\src\\third_party\\ts_stb_sprintf.h",
+              "RelativeDocumentMoniker": "src\\third_party\\ts_stb_sprintf.h",
+              "ToolTip": "D:\\Users\\antoi\\source\\repos\\D3D12\\src\\third_party\\ts_stb_sprintf.h",
+              "RelativeToolTip": "src\\third_party\\ts_stb_sprintf.h",
+              "ViewState": "AgIAAA4CAAAAAAAAAAAUwCwCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-27T01:23:00.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "game.c",
+              "DocumentMoniker": "D:\\Users\\antoi\\source\\repos\\D3D12\\src\\game.c",
+              "RelativeDocumentMoniker": "src\\game.c",
+              "ToolTip": "D:\\Users\\antoi\\source\\repos\\D3D12\\src\\game.c",
+              "RelativeToolTip": "src\\game.c",
+              "ViewState": "AgIAAL4CAAAAAAAAAAAwwN8CAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-02-22T01:56:06.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "game",
+              "DocumentMoniker": "D:\\Users\\antoi\\source\\repos\\D3D12\\bin\\debug\\game.exe",
+              "RelativeDocumentMoniker": "bin\\debug\\game.exe",
+              "ToolTip": "D:\\Users\\antoi\\source\\repos\\D3D12\\bin\\debug\\game.exe",
+              "RelativeToolTip": "bin\\debug\\game.exe",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-02-22T01:56:34.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
